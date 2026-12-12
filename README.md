@@ -1,6 +1,6 @@
 # TUGAS Klasifikasi Pendapatan Film dengan MLP
 
-Model Multi-Layer Perceptron (MLP) untuk memprediksi apakah sebuah film berpendapatan **rendah (0)** atau **tinggi (1)** berdasarkan karakteristiknya. Dataset: [The Movies Dataset](https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset).
+Model Multi-Layer Perceptron (MLP) untuk memprediksi apakah sebuah film berpendapatan **rendah (0)** atau **tinggi (1)** berdasarkan karakteristiknya. Dataset: [TMDB 5000 Movie Dataset).
 
 Dibuat oleh Firda Ridzki Utami (2401626).
 
